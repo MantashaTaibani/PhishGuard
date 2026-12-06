@@ -37,13 +37,35 @@ PhishGuard/
 
 ## Installation
 
-Clone the repository:
+### 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/PhishGuard.git
+Open your Ubuntu terminal and run:
 
-Navigate into the project:
+```bash
+git clone https://github.com/MantashaTaibani/PhishGuard.git
+```
 
+### 2. Navigate to the Project Directory
+
+```bash
 cd PhishGuard
+```
+
+### 3. Run PhishGuard
+
+No additional dependencies are required. Run the following command to start the program:
+
+```bash
+python3 main.py
+```
+
+### 4. View Previous Reports
+
+To view previously generated analysis reports, run:
+
+```bash
+python3 view_reports.py
+```
 
 ## Usage
 
@@ -70,7 +92,7 @@ PhishGuard is an educational, rule-based detection tool.
 
 It does not guarantee that an email is safe or malicious. Its results should be treated as indicators for further investigation.
 
-## Author
+
 
 Mantasha Taibani
 
